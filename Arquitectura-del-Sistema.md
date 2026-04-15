@@ -1,6 +1,3 @@
-
-### Arquitectura del Sistema
-
 TransferLog sigue una arquitectura cliente-servidor basada en **Backend as a Service (BaaS)**, separando la capa de presentación móvil, la lógica de negocio y los servicios en la nube.
 
 ### Stack tecnológico
