@@ -80,7 +80,7 @@ Funciones auxiliares reutilizables que apoyan la lógica principal. Ejemplos:
 
 ##### src/navigation/
 Define cómo se mueve el usuario dentro de la aplicación:
-* Navegación por pestañas
+* Navegación por tabs
 * Pantallas
 * Rutas privadas según rol
 * Redirecciones tras login
