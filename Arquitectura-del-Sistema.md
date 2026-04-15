@@ -31,11 +31,9 @@ ppp_grupo3_25_26/
 #### Descripción detallada
 
 ##### expo/
-
 Contiene archivos internos y configuraciones usadas por **Expo** para compilar y ejecutar la aplicación móvil. Puede incluir ajustes de plataforma, caché y metadatos del proyecto.
 
 ##### assets/
-
 Almacena todos los recursos gráficos utilizados por la aplicación:
 
 * Logo corporativo
@@ -45,76 +43,57 @@ Almacena todos los recursos gráficos utilizados por la aplicación:
 * Pantalla de carga 
 
 ##### node_modules/
-
 Directorio generado automáticamente al ejecutar `npm install`. Incluye todas las librerías externas necesarias para el funcionamiento del proyecto. No se modifica manualmente.
 
 ##### src/
-
 Carpeta principal donde se organiza todo el código desarrollado por el equipo.
 
 ##### src/components/
-
 Incluye piezas visuales reutilizables para mantener una interfaz modular y limpia. Ejemplos:
-
 * Botón personalizado
 * Tarjeta de empleado
 * Selector de fechas
 * Modal de confirmación
 
 ##### src/config/
-
 Centraliza parámetros globales del sistema:
-
 
 * Variables de entorno
 
-
 ##### src/context/
-
 Gestiona información compartida entre pantallas sin necesidad de pasar datos manualmente entre componentes. Ejemplos:
-
 * Usuario autenticado
 * Sesión activa
 * Estado global de la app
 
 ##### src/database/
-
 Agrupa todo el acceso a datos y la comunicación con la base de datos:
-
 * Consultas SQL
 * Inserciones y actualizaciones
 * Gestión de tablas
 * Servicios para empleados, turnos y vacaciones
 
 ##### src/lib/
-
 Funciones auxiliares reutilizables que apoyan la lógica principal. Ejemplos:
-
 * Configuración de Supabase y conexión con la base de datos, autenticación y servicios.
 
 
 ##### src/navigation/
-
 Define cómo se mueve el usuario dentro de la aplicación:
-
 * Navegación por pestañas
 * Pantallas
 * Rutas privadas según rol
 * Redirecciones tras login
 
 ##### src/screens/
-
 Contiene las vistas completas que interactúan con el usuario. Ejemplos:
-
 * Pantalla de inicio de sesión
 * Calendario de turnos
 * Solicitud de vacaciones
 * Panel de administración
 
 ##### src/theme/
-
 Contiene el diseño visual y estilo general de la aplicación:
-
 * Paleta de colores
 * Tipografías
 * Espaciados
@@ -122,7 +101,6 @@ Contiene el diseño visual y estilo general de la aplicación:
 * Diseño coherente en toda la app
 
 ### Flujo general
-
 1. El usuario inicia sesión desde la app.
 2. Supabase valida la identidad.
 3. La app consulta o modifica datos en PostgreSQL.
@@ -130,20 +108,16 @@ Contiene el diseño visual y estilo general de la aplicación:
 5. Las reglas de acceso dependen del rol del usuario.
 
 ### Frontend
-
 Aplicación móvil multiplataforma.
 
 ### Backend as a Service
-
 Se utiliza **Supabase** para:
-
 * Autenticación
 * Base de datos PostgreSQL
 * Sincronización en tiempo real
 * Seguridad y control de acceso
 
 ### Tecnologías previstas
-
 * IDE: VS Code / Supabase Web
 * PostgreSQL
 * Supabase Auth
@@ -156,7 +130,6 @@ Se utiliza **Supabase** para:
 ### Tablas principales
 
 #### employees
-
 * id
 * name
 * email
@@ -166,9 +139,7 @@ Se utiliza **Supabase** para:
 * created_at
 
 
-
 #### shifts
-
 * id
 * employee_id
 * date
@@ -176,7 +147,6 @@ Se utiliza **Supabase** para:
 * notes
 
 #### vacations
-
 * id
 * employee_id
 * start_date
@@ -189,13 +159,11 @@ Se utiliza **Supabase** para:
 ## Roles de Usuario
 
 ### Empleado
-
 * Consultar horario
 * Solicitar vacaciones
 * Ver estado de solicitudes
 
 ### Administrador
-
 * Gestionar empleados
 * Asignar turnos
 * Aprobar/rechazar vacaciones
@@ -206,19 +174,15 @@ Se utiliza **Supabase** para:
 ## Pantallas
 
 ### Inicio
-
 Incluye las estadísticas generales los empleados y el acceso principal al resto de pantallas.
 
 ### Horario
-
 Calendario con visualización de turnos en formato semanal o mensual.
 
 ### Vacaciones
-
 Listado de solicitudes con totales, aprobadas y pendientes, más botón para añadir una nueva con fechas y motivo opcional.
 
 ### Panel de Administración
-
 Gestión completa del sistema, incluye empleados, turnos y vacaciones.
 
 ---
