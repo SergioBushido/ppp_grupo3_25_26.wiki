@@ -186,32 +186,6 @@ Se utiliza **Supabase** para:
 * requested_at
 
 
----
-
-## Funcionalidades
-
-### Gestión de empleados
-
-Añadir, edición y consulta de empleados.
-
-### Gestión de turnos
-
-* Vista semanal y mensual
-* Colores por tipo de turno
-* Cambios visibles en tiempo real
-
-### Vacaciones
-
-* Solicitud de fechas
-* Validación por administrador
-* Control automático de días disponibles
-
-### Multi-dispositivo
-
-Los cambios realizados por administración se reflejan al instante en todos los dispositivos conectados.
-
----
-
 ## Roles de Usuario
 
 ### Empleado
