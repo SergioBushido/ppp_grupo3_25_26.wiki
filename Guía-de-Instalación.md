@@ -13,10 +13,14 @@ cd ppp_grupo3_25_26
 ```
 
 2. Instalar dependencias:
-`npm install`
+```text
+npm install
+```
 
 3. Iniciar el proyecto:
-`npx expo start`
+```text
+npx expo start
+```
 
 4. Ejecutar en:
 * * Android Emulator
