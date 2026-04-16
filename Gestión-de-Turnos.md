@@ -1,7 +1,7 @@
-# Funcionamiento del Calendario
+# 📅 Funcionamiento del Calendario
 El módulo de turnos se basa en un calendario interactivo, disponible tanto para empleados como para administradores, con diferencias de permisos según el rol del usuario.
 
-## Vistas Disponibles
+## 🗓️ Vistas Disponibles
 * Vista mensual
 * Vista semanal
 
