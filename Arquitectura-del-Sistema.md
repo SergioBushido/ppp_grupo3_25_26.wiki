@@ -22,7 +22,7 @@ ppp_grupo3_25_26/
 │   ├── config/        # Configuración global y variables de entorno
 │   ├── context/       # Gestión de estado global mediante Context API (usuario y sesión)
 │   ├── database/      # Consultas, modelos y operaciones CRUD con Supabase/PostgreSQL
-│   ├── lib/           # Conexión con supabase
+│   ├── lib/           # Conexión con Supabase.
 │   ├── navigation/    # Navegación entre pantallas (stacks, tabs, rutas protegidas)
 │   ├── screens/       # Pantallas principales de la app (login, calendario, vacaciones, admin)
 │   └── theme/         # Estilos globales, colores, tipografías y diseño visual
@@ -39,7 +39,6 @@ Almacena todos los recursos gráficos utilizados por la aplicación:
 * Logo corporativo
 * Iconos
 * Imágenes de interfaz
-* Fuentes personalizadas
 * Pantalla de carga 
 
 ##### node_modules/
@@ -49,15 +48,12 @@ Directorio generado automáticamente al ejecutar `npm install`. Incluye todas la
 Carpeta principal donde se organiza todo el código desarrollado por el equipo.
 
 ##### src/components/
-Incluye piezas visuales reutilizables para mantener una interfaz modular y limpia. Ejemplos:
+Incluye piezas visuales reutilizables para mantener una interfaz modular y limpia.
 * Botón personalizado
 * Tarjeta de empleado
-* Selector de fechas
-* Modal de confirmación
 
 ##### src/config/
 Centraliza parámetros globales del sistema:
-
 * Variables de entorno
 
 ##### src/context/
@@ -74,9 +70,8 @@ Agrupa todo el acceso a datos y la comunicación con la base de datos:
 * Servicios para empleados, turnos y vacaciones
 
 ##### src/lib/
-Funciones auxiliares reutilizables que apoyan la lógica principal. Ejemplos:
+Pequeñas funciones reutilizables que ayudan a que la función principal sea más clara y ordenada. Ejemplos:
 * Configuración de Supabase y conexión con la base de datos, autenticación y servicios.
-
 
 ##### src/navigation/
 Define cómo se mueve el usuario dentro de la aplicación:
@@ -117,7 +112,7 @@ Se utiliza **Supabase** para:
 * Sincronización en tiempo real
 * Seguridad y control de acceso
 
-### Tecnologías previstas
+### Tecnologías usadas
 * IDE: VS Code / Supabase Web
 * PostgreSQL
 * Supabase Auth
