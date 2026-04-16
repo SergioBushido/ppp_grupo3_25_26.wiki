@@ -17,9 +17,9 @@
 `npx expo start`
 
 4. Ejecutar en:
-* Android Emulator
-* iOS Simulator
-* Dispositivo físico
+* * Android Emulator
+* * iOS Simulator
+* * Dispositivo físico
 
 ## Configuración Adicional
 * Asegurar la correcta conexión a los servicios de base de datos locales.
