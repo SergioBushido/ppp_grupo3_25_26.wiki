@@ -7,8 +7,8 @@
 
 ## Configuración del Entorno
 1. Clonar el repositorio:
-`git clone https://github.com/tu-repo/proyecto.git`
-`cd proyecto`
+`text git clone https://github.com/SergioBushido/ppp_grupo3_25_26.git`
+`cd ppp_grupo3_25_26`
 
 2. Instalar dependencias:
 `npm install`
