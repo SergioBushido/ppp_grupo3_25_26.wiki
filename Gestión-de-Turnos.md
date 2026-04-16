@@ -13,18 +13,18 @@ El calendario realiza de forma automática las siguientes funciones:
 * Resalta el día actual.
 * Distingue visualmente los días pertenecientes al mes actual de los días adyacentes.
 Muestra de forma gráfica:
-* * Turnos asignados.
-* * Vacaciones aprobadas.
-* * Días libres (domingos sin turno ni vacaciones).
+    - Turnos asignados.
+    - Vacaciones aprobadas.
+    - Días libres (domingos sin turno ni vacaciones).
 
 ## Visualización de Turnos y Vacaciones
 ### Por cada día del calendario:
 
 * Turnos
 Iconos y colores diferenciados según el tipo:
-* * Mañana
-* * Tarde
-* * Noche
+    - Mañana
+    - Tarde
+    - Noche
 
 * Vacaciones
 Bloque visual con la etiqueta “Vacaciones”.
@@ -35,9 +35,9 @@ Día sin asignaciones (condición especial aplicada a los domingos).
 ### 📌 Al seleccionar un día
 * Se muestra el detalle de los turnos asignados.
 * En modo administrador, además:
- * Se visualiza el nombre del empleado.
- * Aparece un botón para eliminar el turno.
- * Se habilita el acceso a la asignación de nuevos turnos.
+    - Se visualiza el nombre del empleado.
+    - Aparece un botón para eliminar el turno.
+    - Se habilita el acceso a la asignación de nuevos turnos.
 
 
 ## ➕ Asignación de Turnos (Individual)
@@ -59,11 +59,11 @@ El sistema incluye una planificación masiva avanzada que permite:
 * Seleccionar un empleado.
 * "Pintar" turnos directamente sobre el calendario.
 * Uso de un pincel de asignación:
-* * Mañana
-* * Tarde
-* * Noche
-* * Vacaciones
-* * Borrado
+    - Mañana
+    - Tarde
+    - Noche
+    - Vacaciones
+    - Borrado
 
 
 Una vez finalizada la planificación, se realiza el guardado conjunto de todos los cambios.
@@ -82,8 +82,8 @@ Funcionalidad adicional disponible para administradores:
 
 * Copiar la planificación de la semana anterior.
 * Detección automática de conflictos:
-* * Vacaciones aprobadas.
-* * Turnos duplicados.
+    - Vacaciones aprobadas.
+    - Turnos duplicados.
 
 Antes de aplicar los cambios:
 
