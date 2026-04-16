@@ -25,10 +25,3 @@
 * Asegurar la correcta conexión a los servicios de base de datos locales.
 * Verificar permisos del calendario y almacenamiento (PDF).
 * Configurar variables de entorno si aplica.
-
-Si quieres, en el siguiente mensaje puedo:
-
-* Adaptar este contenido al formato exacto de GitHub Wiki.
-* Hacer una versión más sencilla para profesores.
-* Extraer diagramas (flujo, arquitectura, casos de uso) a partir del código.
-* Redactarlo exactamente según el anteproyecto PPP.
