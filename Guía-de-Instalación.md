@@ -16,7 +16,7 @@
 3. Iniciar el proyecto:
 `npx expo start`
 
-4.Ejecutar en:
+4. Ejecutar en:
 * Android Emulator
 * iOS Simulator
 * Dispositivo físico
