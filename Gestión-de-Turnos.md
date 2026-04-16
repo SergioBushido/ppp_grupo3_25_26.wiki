@@ -1,10 +1,9 @@
 # 📅 Funcionamiento del Calendario
 El módulo de turnos se basa en un calendario interactivo, disponible tanto para empleados como para administradores, con diferencias de permisos según el rol del usuario.
 
-## 🗓️ Vistas Disponibles
+## 🗓️ Opciones Disponibles
 * Vista mensual
 * Vista semanal
-
 
 ## Comportamiento del Calendario
 El calendario realiza de forma automática las siguientes funciones:
@@ -20,11 +19,10 @@ Muestra de forma gráfica:
 ## Visualización de Turnos y Vacaciones
 ### Por cada día del calendario:
 
-* Turnos
-Iconos y colores diferenciados según el tipo:
-    - Mañana
-    - Tarde
-    - Noche
+* Iconos colores diferenciados según el tipo:
+    - Mañana.
+    - Tarde.
+    - Noche.
 
 * Vacaciones
 Bloque visual con la etiqueta “Vacaciones”.
