@@ -1,6 +1,6 @@
 TransferLog tiene una arquitectura cliente-servidor basada en **Backend as a Service (BaaS)**, separando la capa de presentación móvil, la lógica de negocio y los servicios en la nube.
 
-### Stack tecnológico
+### 🛠️ Stack tecnológico
 
 * **Frontend móvil:** Framework multiplataforma para Android/iOS.
 * **Backend:** Supabase.
@@ -10,22 +10,17 @@ TransferLog tiene una arquitectura cliente-servidor basada en **Backend as a Ser
 * **Control de versiones:** Git + GitHub.
 * **Entorno de desarrollo:** VS Code / Supabase Web.
 
-### Estructura del proyecto
+### 📁 Estructura del proyecto
 
 ```text
-ppp_grupo3_25_26/
-├── expo/              # Configuración y archivos generados por Expo
-├── assets/            # Recursos estáticos: imágenes, iconos, fuentes y splash
-├── node_modules/      # Dependencias instaladas por npm
-├── src/               # Código fuente principal de la aplicación
-│   ├── components/    # Componentes reutilizables de interfaz (botones, cards, inputs, modales)
-│   ├── config/        # Configuración global y variables de entorno
-│   ├── context/       # Gestión de estado global mediante Context API (usuario y sesión)
-│   ├── database/      # Consultas, modelos y operaciones CRUD con Supabase/PostgreSQL
-│   ├── lib/           # Conexión con Supabase.
-│   ├── navigation/    # Navegación entre pantallas (stacks, tabs, rutas protegidas)
-│   ├── screens/       # Pantallas principales de la app (login, calendario, vacaciones, admin)
-│   └── theme/         # Estilos globales, colores, tipografías y diseño visual
+src/
+├── components/     # Componentes de UI (ShiftBadge, VacationCard, etc.)
+├── context/        # Estado global (AuthContext y sesión)
+├── database/       # Servicios CRUD (employeeService, shiftService, vacationService)
+├── lib/            # Configuración de clientes (Supabase Client)
+├── navigation/     # Configuración de rutas y pestañas
+├── screens/        # Pantallas (Admin, Home, Calendar, Vacations, etc.)
+└── theme/          # Sistema de diseño (Colores, Tipografía)
 ```
 
 #### Descripción detallada
