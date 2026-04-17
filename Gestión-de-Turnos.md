@@ -34,7 +34,6 @@ Día sin asignaciones (condición especial aplicada a los domingos).
 * Se muestra el detalle de los turnos asignados.
 * En modo administrador, además:
     - Se visualiza el nombre del empleado.
-    - Aparece un botón para eliminar el turno.
     - Se habilita el acceso a la asignación de nuevos turnos.
 
 
@@ -53,21 +52,20 @@ Antes de crear un turno, el sistema valida:
 
 
 ## 🧑‍💼 Asignación Masiva de Turnos (Administrador)
-El sistema incluye una planificación masiva avanzada que permite:
+El sistema incluye la posibilidad de:
 * Seleccionar un empleado.
-* "Pintar" turnos directamente sobre el calendario.
-* Uso de un pincel de asignación:
+* Seleccionar el tipo de turno mediante botones:
     - Mañana
     - Tarde
     - Noche
     - Vacaciones
     - Borrado
+* Y "Pintar/seleccionar" los turnos directamente sobre el calendario.
 
+Una vez finalizada la planificación, se realiza el guardado todos los cambios.
 
-Una vez finalizada la planificación, se realiza el guardado conjunto de todos los cambios.
-
-## 🔄 Durante el guardado masivo
-El sistema ejecuta automáticamente las siguientes acciones:
+## 🔄 Durante el guardado
+El sistema hacer automáticamente las acciones:
 
 * Elimina los turnos previos del día.
 * Crea nuevos turnos en bloque.
@@ -84,6 +82,5 @@ Funcionalidad adicional disponible para administradores:
     - Turnos duplicados.
 
 Antes de aplicar los cambios:
-
 * Se muestra un resumen detallado.
 * Solo se copian los turnos válidos, omitiendo los conflictivos.
