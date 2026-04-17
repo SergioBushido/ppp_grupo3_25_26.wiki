@@ -1,36 +1,37 @@
-## Flujo de Solicitud (Empleado)
+## 🚶 Flujo de Solicitud (Empleado)
 
-1. El empleado accede a Mis Vacaciones.
-2. Visualiza:
-* * Días disponibles.
-* * Solicitudes aprobadas.
-* * Solicitudes pendientes.
+1. El empleado accede a *Mis Vacaciones*.
+2. Puede ver:
+   - Días disponibles.
+   - Solicitudes aprobadas.
+   - Solicitudes pendientes.
 
 3. Puede:
-* * Crear una nueva solicitud.
-* * Cancelar solicitudes pendientes.
+   - Crear una nueva solicitud.
+   - Cancelar solicitudes pendientes.
 
-Las solicitudes se cargan:
+🔄 Las solicitudes se cargan:
 * Al iniciar la pantalla.
 * Al volver a la pantalla (focus).
 * Al cambiar los días disponibles del usuario.
 
 
-## Estados de Vacaciones
+## 📌 Estados de Vacaciones
+
 Cada solicitud puede estar en uno de los siguientes estados:
 
-* pending → Pendiente de aprobación.
-* approved → Aprobada.
-* rejected / cancelada.
+* ⏳ Pending → Pendiente de aprobación.
+* ✅ Approved → Aprobada.
+* ❌ Rejected / cancelada.
 
-Los estados se reflejan:
-
+**Los estados se reflejan en:**
 * En el listado.
-* En los contadores superiores.
-* En el calendario de turnos.
+* Los indicadores superiores.
+* El calendario de turnos.
 
 
-## Gestión de Vacaciones (Administrador)
+## 🧑‍💼 Gestión de Vacaciones (Administrador)
+
 Desde el panel de administración se puede:
 
 * Ver todas las solicitudes.
@@ -39,13 +40,13 @@ Desde el panel de administración se puede:
 * Cancelar o reactivar solicitudes.
 * Eliminar solicitudes definitivamente.
 
-Cada acción:
-
-* Solicita confirmación mediante alertas.
+⚠️ Cada acción:
+* Solicita confirmación mediante modal.
 * Actualiza automáticamente los datos visibles.
 
 
 ## Validaciones Clave
+
 * Un empleado no puede tener turnos durante vacaciones aprobadas.
 * Los días disponibles se actualizan al aprobar o cancelar vacaciones.
-* Las vacaciones masivas generadas desde turnos se aprueban automáticamente.
+* Las vacaciones generadas desde turnos se aprueban automáticamente.
